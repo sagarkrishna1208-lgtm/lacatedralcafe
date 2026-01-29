@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>La Catedral Café | Little Village</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --brown:#3b2f2f;
+  --cream:#f7efe5;
+  --gold:#c7a24c;
+}
+body{
+  margin:0;
+  font-family:'Inter', sans-serif;
+  background:var(--cream);
+  color:#222;
+}
+header{
+  background:#2a1f1f;
+  color:white;
+  padding:60px 20px;
+  text-align:center;
+}
+header h1{
+  font-family:'Playfair Display', serif;
+  font-size:3rem;
+  margin-bottom:10px;
+}
+header p{
+  font-size:1.1rem;
+  opacity:0.9;
+}
+
+.section{
+  padding:60px 20px;
+  max-width:1100px;
+  margin:auto;
+}
+.section h2{
+  font-family:'Playfair Display', serif;
+  color:var(--brown);
+  font-size:2.2rem;
+  margin-bottom:20px;
+}
+.about{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:30px;
+}
+.about p{
+  font-size:1rem;
+  line-height:1.7;
+}
+
+.menu{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+.menu-item{
+  background:white;
+  padding:20px;
+  border-radius:10px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.08);
+}
+.menu-item h3{
+  margin-top:0;
+  color:var(--brown);
+}
+
+.location iframe{
+  width:100%;
+  height:350px;
+  border-radius:12px;
+  border:none;
+}
+
+.buttons{
+  display:flex;
+  gap:15px;
+  flex-wrap:wrap;
+}
+.buttons a{
+  text-decoration:none;
+  padding:14px 22px;
+  border-radius:30px;
+  background:var(--brown);
+  color:white;
+  font-weight:500;
+}
+.buttons a.secondary{
+  background:transparent;
+  color:var(--brown);
+  border:2px solid var(--brown);
+}
+
+footer{
+  background:#2a1f1f;
+  color:#ccc;
+  text-align:center;
+  padding:20px;
+  font-size:0.9rem;
+}
+
+@media(max-width:768px){
+  .about{
+    grid-template-columns:1fr;
+  }
+  header h1{
+    font-size:2.4rem;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>La Catedral Café</h1>
+  <p>Heart of Little Village • Coffee • Culture • Community</p>
+</header>
+
+<section class="section">
+  <h2>About Us</h2>
+  <div class="about">
+    <p>
+      La Catedral Café is a neighborhood café rooted in the culture and spirit of Little Village.
+      We’re a place where coffee meets conversation, where flavors tell stories, and where everyone
+      feels at home.
+    </p>
+    <p>
+      From freshly brewed coffee to comforting café favorites, we take pride in serving our
+      community with warmth, quality, and tradition — every single day.
+    </p>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Menu Highlights</h2>
+  <div class="menu">
+    <div class="menu-item">
+      <h3>Specialty Coffee</h3>
+      <p>Freshly brewed coffee made with rich, bold flavors.</p>
+    </div>
+    <div class="menu-item">
+      <h3>Traditional Café Drinks</h3>
+      <p>Classic beverages inspired by local tastes.</p>
+    </div>
+    <div class="menu-item">
+      <h3>Breakfast & Snacks</h3>
+      <p>Perfect pairings for your coffee, made fresh.</p>
+    </div>
+    <div class="menu-item">
+      <h3>House Specials</h3>
+      <p>Customer favorites that keep people coming back.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section location">
+  <h2>Visit Us</h2>
+  <iframe 
+    src="https://maps.google.com/maps?q=La%20Catedral%20Cafe%20Little%20Village&t=&z=15&ie=UTF8&iwloc=&output=embed">
+  </iframe>
+
+  <br><br>
+  <div class="buttons">
+    <a href="https://maps.app.goo.gl/yAoAe6dkXnCMictD8" target="_blank">Get Directions</a>
+    <a href="tel:+1XXXXXXXXXX" class="secondary">Call Now</a>
+  </div>
+</section>
+
+<footer>
+  © 2026 La Catedral Café • Little Village
+</footer>
+
+</body>
+</html>
